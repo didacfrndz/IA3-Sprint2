@@ -1,0 +1,41 @@
+
+/* ===== ESTILOS GENERALES ===== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== CABECERA PRINCIPAL ===== */
+
+.cabecera {
+  width: 1440px;
+  height: 68px;
+
+  display: flex;
+  align-items: center;
+}
+
+/* ===== CONTENEDOR DE LA MARCA ===== */
+
+.contenedor-marca {
+  width: 159px;
+  height: 24px;
+  margin-left: 100px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ===== TEXTO DE LA MARCA ===== */
+
+.nombre-marca {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 100%;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
