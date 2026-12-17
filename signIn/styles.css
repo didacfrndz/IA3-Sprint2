@@ -7,10 +7,15 @@
   box-sizing: border-box;
 }
 
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
 /* ===== CABECERA PRINCIPAL ===== */
 
 .cabecera {
-  width: 1440px;
+  width: 100%;
   height: 68px;
 
   display: flex;
@@ -38,4 +43,121 @@
   line-height: 100%;
   letter-spacing: 0.02em;
   white-space: nowrap;
+}
+
+/* ===== MAIN ===== */
+
+.main-container {
+  width: 400px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-height: calc(100vh - 68px);
+}
+
+/* ===== TÍTULO ===== */
+
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 100%;
+  letter-spacing: 0;
+  margin-bottom: 32px;
+}
+
+/* ===== FORMULARIO ===== */
+
+.login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login-form input[type="email"],
+.login-form input[type="password"] {
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 4px;
+  background-color: #f2f2f2;
+  font-size: 14px;
+  outline: none;
+}
+
+/* ===== OPCIONES DEL FORMULARIO ===== */
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.form-options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+/* ===== LABELS DEL FORMULARIO ===== */
+
+.login-form > label {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  font-style: medium;
+  line-height: 140%;
+  letter-spacing: 0.02em;
+  
+}
+.form-options input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.form-options a {
+  color: #2f80ed;
+  text-decoration: none;
+}
+
+.form-options a:hover {
+  text-decoration: underline;
+}
+
+/* ===== BOTÓN ===== */
+
+button {
+  width: 100%;
+  height: 44px;
+  border: none;
+  border-radius: 4px;
+  background-color: #2f80ed;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #246dcc;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 480px) {
+  .main-container {
+    width: calc(100% - 40px);
+  }
+
+  .contenedor-marca {
+    margin-left: 20px;
+  }
 }
